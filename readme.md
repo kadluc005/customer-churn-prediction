@@ -19,6 +19,7 @@ Installation de l'environnement
 1. Cloner le dépôt (ou extraire l'archive .zip)
 
 git clone <https://github.com/kadluc005/customer-churn-prediction>
+
 cd <customer-churn-prediction>
 
 
